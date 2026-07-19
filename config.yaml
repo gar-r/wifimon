@@ -1,0 +1,6 @@
+interval_seconds: 60
+ping_target: "8.8.8.8"
+ping_count: 3
+csv_file: "metrics.csv"
+log_file: "wifimon.log"
+log_level: "INFO"

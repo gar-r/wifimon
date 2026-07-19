@@ -1,0 +1,5 @@
+metrics.csv
+wifimon.log
+__pycache__/
+*.pyc
+*.pyo

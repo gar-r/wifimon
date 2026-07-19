@@ -1,0 +1,15 @@
+[Unit]
+Description=WiFi Connectivity Monitor
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/wifimon
+ExecStart=/usr/bin/python3 /home/pi/wifimon/wifimon.py -c /home/pi/wifimon/config.yaml
+Restart=on-failure
+RestartSec=30
+
+[Install]
+WantedBy=multi-user.target
